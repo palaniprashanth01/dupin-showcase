@@ -1,0 +1,45 @@
+{
+ "source": "DEMO MODE (synthetic data)",
+ "shots": [
+  {
+   "file": "program.png",
+   "title": "Programs & scope",
+   "caption": "Typed scope rules. Nothing is in scope until you approve it; out-of-scope rules always win."
+  },
+  {
+   "file": "session.png",
+   "title": "A research session",
+   "caption": "A live timeline of agent steps and tool runs, with cost against the session budget."
+  },
+  {
+   "file": "approvals.png",
+   "title": "Approvals",
+   "caption": "An active step waits with its exact command, risk and the agent's reason."
+  },
+  {
+   "file": "findings.png",
+   "title": "Findings",
+   "caption": "Every case, from unverified candidate to accepted report."
+  },
+  {
+   "file": "case-court.png",
+   "title": "The Verification Court",
+   "caption": "Deterministic checks first; then Prosecutor, Defense and Judge. Advice only."
+  },
+  {
+   "file": "case-report.png",
+   "title": "Report",
+   "caption": "Templates per platform, a CVSS 3.1 calculator, and Markdown, JSON or PDF export."
+  },
+  {
+   "file": "casebook.png",
+   "title": "Casebook",
+   "caption": "Every Court case: what the evidence gate found and what the Judge advised."
+  },
+  {
+   "file": "costs.png",
+   "title": "Costs",
+   "caption": "Spend against the monthly budget, cost per verified case, and actual rewards."
+  }
+ ]
+}
